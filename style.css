@@ -863,99 +863,16 @@ figcaption {
   margin-inline: auto;
 }
 
-/* Skills: scannable tools list */
-.skills ul.tools {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  column-gap: 1.5rem;
+/* Achievements: category line and longer section heading */
+.certs small {
+  display: block;
+  margin-top: 0.3rem;
+  font: 400 0.88rem/1.5 var(--sans);
+  color: var(--muted);
 }
-
-/* Key features list (Sissy Beauty Store) */
-.feat {
-  list-style: none;
-  padding: 0;
-  border-top: 1px solid var(--ink);
-}
-.feat li {
-  display: grid;
-  grid-template-columns: minmax(130px, 200px) 1fr;
-  gap: 0.3rem 1.5rem;
-  padding: 0.8rem 0;
-  border-bottom: 1px solid var(--line);
-  font-size: 0.95rem;
-}
-.feat strong {
-  font-family: var(--serif);
-  font-weight: 500;
-  font-size: 1.05rem;
-}
-.feat span {
-  color: #40454c;
-}
-figcaption strong {
-  font-weight: 500;
-  color: var(--ink);
-}
-
-/* Responsive hardening */
-html {
-  overflow-x: clip;
-}
-img {
-  max-width: 100%;
-}
-.mfacts dd,
-.contact dd,
-.certs span,
-.timeline h3 {
-  overflow-wrap: anywhere;
-}
-body:has(dialog[open]) {
-  overflow: hidden;
-}
-.burger {
-  min-height: 44px;
-}
-@media (max-width: 900px) {
-  .hero h1 {
-    letter-spacing: -0.03em;
-  }
-  dialog {
-    max-height: 90dvh;
-  }
-}
-@media (max-width: 640px) {
-  .skills ul.tools {
-    grid-template-columns: 1fr 1fr;
-  }
-  .feat li {
-    grid-template-columns: 1fr;
-  }
-  .mnav button,
-  .close,
-  .btn {
-    min-height: 44px;
-  }
-  .mnav button {
-    padding: 0.4rem 1rem;
-  }
-  dialog {
-    height: 100dvh;
-    max-height: 100dvh;
-  }
-  .timeline h3,
-  .card h3 {
-    font-size: 1.3rem;
-  }
-  .shot.narrow {
-    max-width: 260px;
-  }
-  .contact dd {
-    font-size: 1.15rem;
-  }
-}
-@media (max-width: 380px) {
-  .skills ul.tools {
-    grid-template-columns: 1fr;
+@media (min-width: 901px) {
+  #learning > h2 {
+    font-size: clamp(1.8rem, 3.4vw, 2.2rem);
+    width: calc(100% + 2.5rem);
   }
 }
